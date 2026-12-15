@@ -24,3 +24,5 @@
 ### OS files ###
 Thumbs.db
 Desktop.ini
+
+src/main/resources/application.properties
